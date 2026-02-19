@@ -1,0 +1,42 @@
+# Build outputs
+dist/
+build/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application bundles and executables
+*.app/
+*.exe
+*.dmg
+*.deb
+*.rpm
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
