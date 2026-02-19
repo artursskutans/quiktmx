@@ -30,8 +30,11 @@ Thumbs.db
 *.app/
 *.exe
 *.dmg
+*.dmg.zip
 *.deb
 *.rpm
+*.zip
+*.pkg
 
 # Logs
 *.log
